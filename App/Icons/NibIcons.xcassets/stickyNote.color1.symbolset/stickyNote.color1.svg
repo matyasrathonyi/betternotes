@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generated from the masters in Design/Icons. Do not edit. -->
+<svg width="800" height="600" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="Notes" font-family="'LucidaGrande', 'Lucida Grande', sans-serif" font-weight="500" font-size="13px">
+        <rect x="0" y="0" width="800" height="600" fill="white"/>
+        <text id="template-version" fill="#505050" x="785.0" y="575.0" text-anchor="end">Template v.2.0</text>
+    </g>
+    <g id="Guides" stroke="rgb(39,170,225)" stroke-width="0.5px">
+        <path id="Capline-S" d="M18,76 l800,0" />
+        <path id="Baseline-S" d="M18,146 l800,0" />
+        <path id="Capline-M" d="M18,276 l800,0" />
+        <path id="Baseline-M" d="M18,346 l800,0" />
+        <path id="Capline-L" d="M18,476 l800,0" />
+        <path id="Baseline-L" d="M18,546 l800,0" />
+        <path id="left-margin-Regular-M" d="M40,256 l0,110" />
+        <path id="right-margin-Regular-M" d="M166,256 l0,110" />
+        <path id="left-margin-Semibold-M" d="M190,256 l0,110" />
+        <path id="right-margin-Semibold-M" d="M316,256 l0,110" />
+        <path id="left-margin-Bold-M" d="M340,256 l0,110" />
+        <path id="right-margin-Bold-M" d="M466,256 l0,110" />
+    </g>
+    <g id="Symbols">
+        <g id="Regular-M">
+            <path d="M119.2,352.55L116.13,355.63L116.13,334.63C116.13,328.82 120.82,324.13 126.63,324.13L147.63,324.13Z" />
+        </g>
+        <g id="Semibold-M">
+            <path d="M269.2,352.55L266.13,355.63L266.13,334.63C266.13,328.82 270.82,324.13 276.63,324.13L297.63,324.13Z" />
+        </g>
+        <g id="Bold-M">
+            <path d="M419.2,352.55L416.13,355.63L416.13,334.63C416.13,328.82 420.82,324.13 426.63,324.13L447.63,324.13Z" />
+        </g>
+    </g>
+</svg>

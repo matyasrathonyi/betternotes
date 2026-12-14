@@ -1,0 +1,26 @@
+// Nib build configuration (project level, Debug and Release).
+//
+// Simulator and other non-device builds keep notebooks on the device ("This build has no iCloud"), so
+// every build works without an Apple account. iPad installs always pass the iCloud values on the
+// command line (container iCloud.com.matyasrathonyi.nib, Config/Nib.entitlements). Config/iCloud.xcconfig (gitignored) still overrides
+// these defaults for a checkout that wants iCloud in every build.
+NIB_ICLOUD_CONTAINER =
+NIB_ENTITLEMENTS = Config/Nib-Local.entitlements
+// The app and the NibWidgets extension share group.com.matyasrathonyi.nib (both
+// entitlements files above carry it); the widget's own file is Config/NibWidgets.entitlements.
+NIB_WIDGET_ENTITLEMENTS = Config/NibWidgets.entitlements
+// The share extension (Share/) joins the same group and nothing else.
+NIB_SHARE_ENTITLEMENTS = Config/NibShare.entitlements
+
+// App icon. Every build carries the beta icon (the nib as a blueprint) unless it is a production build:
+// the App Store archive passes NIB_APP_ICON=AppIcon on the xcodebuild command line, and nothing else does.
+// The default is the beta icon on purpose, so a test build can never go out looking like production.
+NIB_APP_ICON = AppIconBeta
+
+// The Mac app's bundle name (WRAPPER_NAME on the Mac only, project.yml). The Mac App Store archive
+// (NIB_PLATFORM=mac) passes NIB_MAC_BUNDLE_NAME=Betternotes, so the .pkg installs
+// /Applications/Betternotes.app. Every other Mac build stays
+// Nib.app, which the build and test tools expect. The executable (Contents/MacOS/Nib) and the module stay Nib.
+NIB_MAC_BUNDLE_NAME = Nib
+
+#include? "iCloud.xcconfig"

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<!-- Nib's privacy manifest. Covers the app executable, which statically links NibKit. Call sites and reasons:
+     the PR that added this file. Nothing leaves the device: no tracking, no collected data. -->
+<dict>
+	<key>NSPrivacyTracking</key>
+	<false/>
+	<key>NSPrivacyTrackingDomains</key>
+	<array/>
+	<key>NSPrivacyCollectedDataTypes</key>
+	<array/>
+	<key>NSPrivacyAccessedAPITypes</key>
+	<array>
+		<!-- Settings and UI state in UserDefaults.standard (and @AppStorage), read and written by the app only. No
+		     suite: the widget reads a file in the App Group container, not shared defaults. -->
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>CA92.1</string>
+			</array>
+		</dict>
+		<!-- Modification and creation dates of files in the library, caches and app folders: shown in the
+		     library and backup lists (DDA9.1), used to sort, index and trim (C617.1). -->
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryFileTimestamp</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>C617.1</string>
+				<string>DDA9.1</string>
+			</array>
+		</dict>
+		<!-- ProcessInfo.systemUptime: the notebook import's progress throttle measures time between its own
+		     progress reports (NibImportInk). The field build's hang detector (NIB_INK only) adds mach_absolute_time
+		     for the same purpose. The launch timer's sysctl(KERN_PROC_PID) reads this process's start time, not the
+		     boot time, and is not in this category. -->
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategorySystemBootTime</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>35F9.1</string>
+			</array>
+		</dict>
+		<!-- Free space: saves, recording, backup, restore and import refuse to start or stop when it does not
+		     fit (E174.1); those messages show how much is free (85F4.1); the diagnostic report the person chooses
+		     to export and share lists it (7D9E.1). -->
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryDiskSpace</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>E174.1</string>
+				<string>85F4.1</string>
+				<string>7D9E.1</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

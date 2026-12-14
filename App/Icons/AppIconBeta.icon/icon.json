@@ -1,0 +1,113 @@
+{
+  "fill-specializations": [
+    {
+      "value": {
+        "linear-gradient": [
+          "srgb:0.48627,0.29412,0.85882,1.00000",
+          "srgb:0.27451,0.12549,0.56078,1.00000"
+        ]
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "linear-gradient": [
+          "srgb:0.22745,0.12157,0.41961,1.00000",
+          "srgb:0.10980,0.05490,0.22745,1.00000"
+        ]
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "Outline",
+      "layers": [
+        {
+          "name": "Outline",
+          "image-name": "outline.svg",
+          "glass": true,
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              0,
+              0
+            ]
+          },
+          "fill": "none"
+        }
+      ],
+      "blend-mode": "normal",
+      "blur-material": null,
+      "specular": true,
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.3
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Fill",
+      "layers": [
+        {
+          "name": "Fill",
+          "image-name": "fill.svg",
+          "glass": false,
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              0,
+              0
+            ]
+          },
+          "fill": "none"
+        }
+      ],
+      "blend-mode": "normal",
+      "blur-material": null,
+      "specular": false,
+      "shadow": {
+        "kind": "none",
+        "opacity": 0.0
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Grid",
+      "layers": [
+        {
+          "name": "Grid",
+          "image-name": "grid.svg",
+          "glass": false,
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              0,
+              0
+            ]
+          },
+          "fill": "none"
+        }
+      ],
+      "blend-mode": "normal",
+      "blur-material": null,
+      "specular": false,
+      "shadow": {
+        "kind": "none",
+        "opacity": 0.0
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

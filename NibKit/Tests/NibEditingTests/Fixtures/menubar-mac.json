@@ -1,0 +1,1447 @@
+[
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Betternotes"
+    ],
+    "title" : "About Betternotes"
+  },
+  {
+    "action" : "_performMainMenuShortcutKeyCommand:",
+    "hidden" : false,
+    "input" : ",",
+    "modifiers" : 1,
+    "path" : [
+      "Betternotes"
+    ],
+    "title" : "Settings…"
+  },
+  {
+    "action" : "hide:",
+    "hidden" : false,
+    "input" : "h",
+    "modifiers" : 1,
+    "path" : [
+      "Betternotes"
+    ],
+    "title" : "Hide Betternotes"
+  },
+  {
+    "action" : "hideOtherApplications:",
+    "hidden" : false,
+    "input" : "h",
+    "modifiers" : 5,
+    "path" : [
+      "Betternotes"
+    ],
+    "title" : "Hide Others"
+  },
+  {
+    "action" : "unhideAllApplications:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Betternotes"
+    ],
+    "title" : "Show All"
+  },
+  {
+    "action" : "terminate:",
+    "hidden" : false,
+    "input" : "q",
+    "modifiers" : 1,
+    "path" : [
+      "Betternotes"
+    ],
+    "title" : "Quit Betternotes"
+  },
+  {
+    "action" : "_performMainMenuShortcutKeyCommand:",
+    "hidden" : false,
+    "input" : "n",
+    "modifiers" : 5,
+    "path" : [
+      "File"
+    ],
+    "title" : "New Window"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File"
+    ],
+    "title" : "New Notebook"
+  },
+  {
+    "action" : "_performMainMenuShortcutKeyCommand:",
+    "hidden" : false,
+    "input" : "n",
+    "modifiers" : 1,
+    "path" : [
+      "File"
+    ],
+    "title" : "New Document"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File"
+    ],
+    "title" : "New Hybrid Document"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File"
+    ],
+    "title" : "New Markdown Note"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File"
+    ],
+    "title" : "New Folder"
+  },
+  {
+    "action" : "nibOpenFiles:",
+    "hidden" : false,
+    "input" : "o",
+    "modifiers" : 1,
+    "path" : [
+      "File"
+    ],
+    "title" : "Open…"
+  },
+  {
+    "action" : "_performMainMenuShortcutKeyCommand:",
+    "hidden" : false,
+    "input" : "i",
+    "modifiers" : 3,
+    "path" : [
+      "File"
+    ],
+    "title" : "Import…"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File"
+    ],
+    "title" : "Open Vault Folder…"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File",
+      "Convert"
+    ],
+    "title" : "Markdown to Word…"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File",
+      "Convert"
+    ],
+    "title" : "Word to Markdown…"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File"
+    ],
+    "title" : "Rename…"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File"
+    ],
+    "title" : "Move to…"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File"
+    ],
+    "title" : "Move to Trash"
+  },
+  {
+    "action" : "_performMainMenuShortcutKeyCommand:",
+    "hidden" : false,
+    "input" : "e",
+    "modifiers" : 3,
+    "path" : [
+      "File"
+    ],
+    "title" : "Export…"
+  },
+  {
+    "action" : "_performMainMenuShortcutKeyCommand:",
+    "hidden" : false,
+    "input" : "p",
+    "modifiers" : 1,
+    "path" : [
+      "File"
+    ],
+    "title" : "Print…"
+  },
+  {
+    "action" : "nibMenu_newPage:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File"
+    ],
+    "title" : "New Page"
+  },
+  {
+    "action" : "nibMenu_versionHistory:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File"
+    ],
+    "title" : "Version History…"
+  },
+  {
+    "action" : "nibMenu_exportPDF:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File",
+      "Export As"
+    ],
+    "title" : "PDF…"
+  },
+  {
+    "action" : "nibMenu_exportPDFWithSuggestions:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File",
+      "Export As"
+    ],
+    "title" : "PDF with Suggestions…"
+  },
+  {
+    "action" : "nibMenu_exportWord:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File",
+      "Export As"
+    ],
+    "title" : "Word…"
+  },
+  {
+    "action" : "nibMenu_exportMarkdown:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "File",
+      "Export As"
+    ],
+    "title" : "Markdown…"
+  },
+  {
+    "action" : "nibMenu_closeTab:",
+    "hidden" : false,
+    "input" : "w",
+    "modifiers" : 1,
+    "path" : [
+      "File"
+    ],
+    "title" : "Close Tab"
+  },
+  {
+    "action" : "nibMenu_closeAllTabs:",
+    "hidden" : false,
+    "input" : "w",
+    "modifiers" : 5,
+    "path" : [
+      "File"
+    ],
+    "title" : "Close All Tabs"
+  },
+  {
+    "action" : "nibMenu_closeWindow:",
+    "hidden" : false,
+    "input" : "w",
+    "modifiers" : 3,
+    "path" : [
+      "File"
+    ],
+    "title" : "Close Window"
+  },
+  {
+    "action" : "undo:",
+    "hidden" : false,
+    "input" : "z",
+    "modifiers" : 1,
+    "path" : [
+      "Edit"
+    ],
+    "title" : "Undo"
+  },
+  {
+    "action" : "redo:",
+    "hidden" : false,
+    "input" : "z",
+    "modifiers" : 3,
+    "path" : [
+      "Edit"
+    ],
+    "title" : "Redo"
+  },
+  {
+    "action" : "cut:",
+    "hidden" : false,
+    "input" : "x",
+    "modifiers" : 1,
+    "path" : [
+      "Edit"
+    ],
+    "title" : "Cut"
+  },
+  {
+    "action" : "copy:",
+    "hidden" : false,
+    "input" : "c",
+    "modifiers" : 1,
+    "path" : [
+      "Edit"
+    ],
+    "title" : "Copy"
+  },
+  {
+    "action" : "paste:",
+    "hidden" : false,
+    "input" : "v",
+    "modifiers" : 1,
+    "path" : [
+      "Edit"
+    ],
+    "title" : "Paste"
+  },
+  {
+    "action" : "pasteAndMatchStyle:",
+    "hidden" : false,
+    "input" : "v",
+    "modifiers" : 7,
+    "path" : [
+      "Edit"
+    ],
+    "title" : "Paste and Match Style"
+  },
+  {
+    "action" : "delete:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit"
+    ],
+    "title" : "Delete"
+  },
+  {
+    "action" : "selectAll:",
+    "hidden" : false,
+    "input" : "a",
+    "modifiers" : 1,
+    "path" : [
+      "Edit"
+    ],
+    "title" : "Select All"
+  },
+  {
+    "action" : "find:",
+    "hidden" : false,
+    "input" : "f",
+    "modifiers" : 1,
+    "path" : [
+      "Edit",
+      "Find"
+    ],
+    "title" : "Find…"
+  },
+  {
+    "action" : "findAndReplace:",
+    "hidden" : false,
+    "input" : "f",
+    "modifiers" : 5,
+    "path" : [
+      "Edit",
+      "Find"
+    ],
+    "title" : "Find & Replace"
+  },
+  {
+    "action" : "findNext:",
+    "hidden" : false,
+    "input" : "g",
+    "modifiers" : 1,
+    "path" : [
+      "Edit",
+      "Find"
+    ],
+    "title" : "Find Next"
+  },
+  {
+    "action" : "findPrevious:",
+    "hidden" : false,
+    "input" : "g",
+    "modifiers" : 3,
+    "path" : [
+      "Edit",
+      "Find"
+    ],
+    "title" : "Find Previous"
+  },
+  {
+    "action" : "useSelectionForFind:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Find"
+    ],
+    "title" : "Use Selection for Find"
+  },
+  {
+    "action" : "showGuessPanel:",
+    "hidden" : false,
+    "input" : ":",
+    "modifiers" : 1,
+    "path" : [
+      "Edit",
+      "Spelling and Grammar"
+    ],
+    "title" : "Show Spelling and Grammar"
+  },
+  {
+    "action" : "checkSpelling:",
+    "hidden" : false,
+    "input" : ";",
+    "modifiers" : 1,
+    "path" : [
+      "Edit",
+      "Spelling and Grammar"
+    ],
+    "title" : "Check Document Now"
+  },
+  {
+    "action" : "toggleContinuousSpellChecking:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Spelling and Grammar"
+    ],
+    "title" : "Check Spelling While Typing"
+  },
+  {
+    "action" : "toggleGrammarChecking:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Spelling and Grammar"
+    ],
+    "title" : "Check Grammar With Spelling"
+  },
+  {
+    "action" : "toggleAutomaticSpellingCorrection:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Spelling and Grammar"
+    ],
+    "title" : "Correct Spelling Automatically"
+  },
+  {
+    "action" : "orderFrontSubstitutionsPanel:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Substitutions"
+    ],
+    "title" : "Smart Substitutions"
+  },
+  {
+    "action" : "toggleSmartInsertDelete:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Substitutions"
+    ],
+    "title" : "Smart Copy\/Paste"
+  },
+  {
+    "action" : "toggleAutomaticQuoteSubstitution:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Substitutions"
+    ],
+    "title" : "Smart Quotes"
+  },
+  {
+    "action" : "toggleAutomaticDashSubstitution:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Substitutions"
+    ],
+    "title" : "Smart Dashes"
+  },
+  {
+    "action" : "toggleAutomaticLinkDetection:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Substitutions"
+    ],
+    "title" : "Smart Links"
+  },
+  {
+    "action" : "toggleAutomaticTextReplacement:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Substitutions"
+    ],
+    "title" : "Text Replacement"
+  },
+  {
+    "action" : "makeUpperCase:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Transformations"
+    ],
+    "title" : "Make Upper Case"
+  },
+  {
+    "action" : "makeLowerCase:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Transformations"
+    ],
+    "title" : "Make Lower Case"
+  },
+  {
+    "action" : "capitalize:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Transformations"
+    ],
+    "title" : "Capitalize"
+  },
+  {
+    "action" : "startSpeaking:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Speech"
+    ],
+    "title" : "Start Speaking"
+  },
+  {
+    "action" : "stopSpeaking:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit",
+      "Speech"
+    ],
+    "title" : "Stop Speaking"
+  },
+  {
+    "action" : "nibMenu_duplicate:",
+    "hidden" : false,
+    "input" : "d",
+    "modifiers" : 1,
+    "path" : [
+      "Edit"
+    ],
+    "title" : "Duplicate"
+  },
+  {
+    "action" : "nibMenu_insertPicture:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit"
+    ],
+    "title" : "Insert Picture…"
+  },
+  {
+    "action" : "nibMenu_addComment:",
+    "hidden" : false,
+    "input" : "m",
+    "modifiers" : 5,
+    "path" : [
+      "Edit"
+    ],
+    "title" : "Add Comment"
+  },
+  {
+    "action" : "nibMenu_acceptAllSuggestions:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit"
+    ],
+    "title" : "Accept All Suggestions"
+  },
+  {
+    "action" : "nibMenu_rejectAllSuggestions:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Edit"
+    ],
+    "title" : "Reject All Suggestions"
+  },
+  {
+    "action" : "nibMenu_paragraph:",
+    "hidden" : false,
+    "input" : "0",
+    "modifiers" : 5,
+    "path" : [
+      "Format",
+      "Paragraph Style"
+    ],
+    "title" : "Normal Text"
+  },
+  {
+    "action" : "nibMenu_title:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Format",
+      "Paragraph Style"
+    ],
+    "title" : "Title"
+  },
+  {
+    "action" : "nibMenu_subtitle:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Format",
+      "Paragraph Style"
+    ],
+    "title" : "Subtitle"
+  },
+  {
+    "action" : "nibMenu_heading1:",
+    "hidden" : false,
+    "input" : "1",
+    "modifiers" : 5,
+    "path" : [
+      "Format",
+      "Paragraph Style"
+    ],
+    "title" : "Heading 1"
+  },
+  {
+    "action" : "nibMenu_heading2:",
+    "hidden" : false,
+    "input" : "2",
+    "modifiers" : 5,
+    "path" : [
+      "Format",
+      "Paragraph Style"
+    ],
+    "title" : "Heading 2"
+  },
+  {
+    "action" : "nibMenu_heading3:",
+    "hidden" : false,
+    "input" : "3",
+    "modifiers" : 5,
+    "path" : [
+      "Format",
+      "Paragraph Style"
+    ],
+    "title" : "Heading 3"
+  },
+  {
+    "action" : "nibMenu_bulletList:",
+    "hidden" : false,
+    "input" : "4",
+    "modifiers" : 5,
+    "path" : [
+      "Format",
+      "Paragraph Style"
+    ],
+    "title" : "Bulleted List"
+  },
+  {
+    "action" : "nibMenu_numberedList:",
+    "hidden" : false,
+    "input" : "5",
+    "modifiers" : 5,
+    "path" : [
+      "Format",
+      "Paragraph Style"
+    ],
+    "title" : "Numbered List"
+  },
+  {
+    "action" : "nibMenu_checkList:",
+    "hidden" : false,
+    "input" : "6",
+    "modifiers" : 5,
+    "path" : [
+      "Format",
+      "Paragraph Style"
+    ],
+    "title" : "Checklist"
+  },
+  {
+    "action" : "nibMenu_toggleList:",
+    "hidden" : false,
+    "input" : "7",
+    "modifiers" : 5,
+    "path" : [
+      "Format",
+      "Paragraph Style"
+    ],
+    "title" : "Toggle List"
+  },
+  {
+    "action" : "nibMenu_codeBlock:",
+    "hidden" : false,
+    "input" : "8",
+    "modifiers" : 5,
+    "path" : [
+      "Format",
+      "Paragraph Style"
+    ],
+    "title" : "Code Block"
+  },
+  {
+    "action" : "nibMenu_bold:",
+    "hidden" : false,
+    "input" : "b",
+    "modifiers" : 1,
+    "path" : [
+      "Format",
+      "Font"
+    ],
+    "title" : "Bold"
+  },
+  {
+    "action" : "nibMenu_italic:",
+    "hidden" : false,
+    "input" : "i",
+    "modifiers" : 1,
+    "path" : [
+      "Format",
+      "Font"
+    ],
+    "title" : "Italic"
+  },
+  {
+    "action" : "nibMenu_underline:",
+    "hidden" : false,
+    "input" : "u",
+    "modifiers" : 1,
+    "path" : [
+      "Format",
+      "Font"
+    ],
+    "title" : "Underline"
+  },
+  {
+    "action" : "nibMenu_strikethrough:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Format",
+      "Font"
+    ],
+    "title" : "Strikethrough"
+  },
+  {
+    "action" : "nibMenu_inlineCode:",
+    "hidden" : false,
+    "input" : "e",
+    "modifiers" : 1,
+    "path" : [
+      "Format",
+      "Font"
+    ],
+    "title" : "Inline Code"
+  },
+  {
+    "action" : "nibMenu_highlight:",
+    "hidden" : false,
+    "input" : "h",
+    "modifiers" : 3,
+    "path" : [
+      "Format",
+      "Font"
+    ],
+    "title" : "Highlight"
+  },
+  {
+    "action" : "nibMenu_link:",
+    "hidden" : false,
+    "input" : "k",
+    "modifiers" : 1,
+    "path" : [
+      "Format",
+      "Font"
+    ],
+    "title" : "Link…"
+  },
+  {
+    "action" : "nibMenu_biggerText:",
+    "hidden" : false,
+    "input" : ".",
+    "modifiers" : 3,
+    "path" : [
+      "Format",
+      "Font"
+    ],
+    "title" : "Bigger"
+  },
+  {
+    "action" : "nibMenu_smallerText:",
+    "hidden" : false,
+    "input" : ",",
+    "modifiers" : 3,
+    "path" : [
+      "Format",
+      "Font"
+    ],
+    "title" : "Smaller"
+  },
+  {
+    "action" : "nibMenu_alignLeft:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Format",
+      "Text"
+    ],
+    "title" : "Align Left"
+  },
+  {
+    "action" : "nibMenu_alignCenter:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Format",
+      "Text"
+    ],
+    "title" : "Center"
+  },
+  {
+    "action" : "nibMenu_alignRight:",
+    "hidden" : false,
+    "input" : "r",
+    "modifiers" : 3,
+    "path" : [
+      "Format",
+      "Text"
+    ],
+    "title" : "Align Right"
+  },
+  {
+    "action" : "nibMenu_justify:",
+    "hidden" : false,
+    "input" : "j",
+    "modifiers" : 3,
+    "path" : [
+      "Format",
+      "Text"
+    ],
+    "title" : "Justify"
+  },
+  {
+    "action" : "nibMenu_indent:",
+    "hidden" : false,
+    "input" : "]",
+    "modifiers" : 1,
+    "path" : [
+      "Format",
+      "Text"
+    ],
+    "title" : "Increase Indent"
+  },
+  {
+    "action" : "nibMenu_outdent:",
+    "hidden" : false,
+    "input" : "[",
+    "modifiers" : 1,
+    "path" : [
+      "Format",
+      "Text"
+    ],
+    "title" : "Decrease Indent"
+  },
+  {
+    "action" : "nibMenu_insertTable:",
+    "hidden" : false,
+    "input" : "t",
+    "modifiers" : 5,
+    "path" : [
+      "Format",
+      "Table"
+    ],
+    "title" : "Insert Table"
+  },
+  {
+    "action" : "nibMenu_addTableRow:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Format",
+      "Table"
+    ],
+    "title" : "Add Row"
+  },
+  {
+    "action" : "nibMenu_addTableColumn:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Format",
+      "Table"
+    ],
+    "title" : "Add Column"
+  },
+  {
+    "action" : "nibMenu_deleteTableRow:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Format",
+      "Table"
+    ],
+    "title" : "Delete Row"
+  },
+  {
+    "action" : "nibMenu_deleteTableColumn:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Format",
+      "Table"
+    ],
+    "title" : "Delete Column"
+  },
+  {
+    "action" : "nibMenu_repeatTableHeader:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Format",
+      "Table"
+    ],
+    "title" : "Repeat Header Row"
+  },
+  {
+    "action" : "nibMenu_zoomIn:",
+    "hidden" : false,
+    "input" : "+",
+    "modifiers" : 1,
+    "path" : [
+      "View"
+    ],
+    "title" : "Zoom In"
+  },
+  {
+    "action" : "nibMenu_zoomIn:",
+    "hidden" : true,
+    "input" : "=",
+    "modifiers" : 1,
+    "path" : [
+      "View"
+    ],
+    "title" : "Zoom In"
+  },
+  {
+    "action" : "nibMenu_zoomOut:",
+    "hidden" : false,
+    "input" : "-",
+    "modifiers" : 1,
+    "path" : [
+      "View"
+    ],
+    "title" : "Zoom Out"
+  },
+  {
+    "action" : "nibMenu_actualSize:",
+    "hidden" : false,
+    "input" : "0",
+    "modifiers" : 1,
+    "path" : [
+      "View"
+    ],
+    "title" : "Actual Size"
+  },
+  {
+    "action" : "nibMenu_zoomToFit:",
+    "hidden" : false,
+    "input" : "9",
+    "modifiers" : 1,
+    "path" : [
+      "View"
+    ],
+    "title" : "Zoom to Fit"
+  },
+  {
+    "action" : "nibMenu_toggleSidebar:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "View"
+    ],
+    "title" : "Show Sidebar"
+  },
+  {
+    "action" : "nibMenu_showComments:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "View"
+    ],
+    "title" : "Show Comments"
+  },
+  {
+    "action" : "nibMenu_pageGrid:",
+    "hidden" : false,
+    "input" : "g",
+    "modifiers" : 9,
+    "path" : [
+      "View"
+    ],
+    "title" : "Page Grid"
+  },
+  {
+    "action" : "nibMenu_modeEditing:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "View",
+      "Mode"
+    ],
+    "title" : "Editing"
+  },
+  {
+    "action" : "nibMenu_modeSuggesting:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "View",
+      "Mode"
+    ],
+    "title" : "Suggesting"
+  },
+  {
+    "action" : "nibMenu_modeViewing:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "View",
+      "Mode"
+    ],
+    "title" : "Viewing"
+  },
+  {
+    "action" : "nibMenu_pageless:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "View"
+    ],
+    "title" : "Pageless"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "View"
+    ],
+    "title" : "Sidebar on the Left"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "View"
+    ],
+    "title" : "Sidebar on the Right"
+  },
+  {
+    "action" : "_performMainMenuShortcutKeyCommand:",
+    "hidden" : false,
+    "input" : "p",
+    "modifiers" : 3,
+    "path" : [
+      "View"
+    ],
+    "title" : "Command Palette…"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "View"
+    ],
+    "title" : "Customize Toolbar…"
+  },
+  {
+    "action" : "toggleFullScreen:",
+    "hidden" : false,
+    "input" : "f",
+    "modifiers" : 9,
+    "path" : [
+      "View"
+    ],
+    "title" : "Enter Full Screen"
+  },
+  {
+    "action" : "_performMainMenuShortcutKeyCommand:",
+    "hidden" : false,
+    "input" : "l",
+    "modifiers" : 3,
+    "path" : [
+      "Go"
+    ],
+    "title" : "Library"
+  },
+  {
+    "action" : "_performMainMenuShortcutKeyCommand:",
+    "hidden" : false,
+    "input" : "b",
+    "modifiers" : 3,
+    "path" : [
+      "Go"
+    ],
+    "title" : "Favorites"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Go"
+    ],
+    "title" : "Enclosing Folder"
+  },
+  {
+    "action" : "",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Go"
+    ],
+    "title" : "Search"
+  },
+  {
+    "action" : "_performMainMenuShortcutKeyCommand:",
+    "hidden" : false,
+    "input" : "o",
+    "modifiers" : 3,
+    "path" : [
+      "Go"
+    ],
+    "title" : "Quick Open…"
+  },
+  {
+    "action" : "nibMenu_jumpToPage:",
+    "hidden" : false,
+    "input" : "g",
+    "modifiers" : 5,
+    "path" : [
+      "Go"
+    ],
+    "title" : "Jump to Page…"
+  },
+  {
+    "action" : "nibMenu_firstPage:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Go"
+    ],
+    "title" : "First Page"
+  },
+  {
+    "action" : "nibMenu_previousPage:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Go"
+    ],
+    "title" : "Previous Page"
+  },
+  {
+    "action" : "nibMenu_nextPage:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Go"
+    ],
+    "title" : "Next Page"
+  },
+  {
+    "action" : "nibMenu_lastPage:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Go"
+    ],
+    "title" : "Last Page"
+  },
+  {
+    "action" : "nibMenu_back:",
+    "hidden" : false,
+    "input" : "UIKeyInputLeftArrow",
+    "modifiers" : 5,
+    "path" : [
+      "Go"
+    ],
+    "title" : "Back"
+  },
+  {
+    "action" : "nibMenu_forward:",
+    "hidden" : false,
+    "input" : "UIKeyInputRightArrow",
+    "modifiers" : 5,
+    "path" : [
+      "Go"
+    ],
+    "title" : "Forward"
+  },
+  {
+    "action" : "nibMenu_text:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Tools"
+    ],
+    "title" : "Text"
+  },
+  {
+    "action" : "nibMenu_image:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Tools"
+    ],
+    "title" : "Image…"
+  },
+  {
+    "action" : "nibMenu_stickyNote:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Tools"
+    ],
+    "title" : "Sticky Note"
+  },
+  {
+    "action" : "performMiniaturize:",
+    "hidden" : false,
+    "input" : "m",
+    "modifiers" : 1,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Minimize"
+  },
+  {
+    "action" : "performZoom:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Zoom"
+  },
+  {
+    "action" : "nibMenu_previousTab:",
+    "hidden" : false,
+    "input" : "[",
+    "modifiers" : 3,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Show Previous Tab"
+  },
+  {
+    "action" : "nibMenu_previousTab:",
+    "hidden" : true,
+    "input" : "\t",
+    "modifiers" : 10,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Show Previous Tab"
+  },
+  {
+    "action" : "nibMenu_nextTab:",
+    "hidden" : false,
+    "input" : "]",
+    "modifiers" : 3,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Show Next Tab"
+  },
+  {
+    "action" : "nibMenu_nextTab:",
+    "hidden" : true,
+    "input" : "\t",
+    "modifiers" : 8,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Show Next Tab"
+  },
+  {
+    "action" : "nibMenu_tab1:",
+    "hidden" : false,
+    "input" : "1",
+    "modifiers" : 1,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Tab 1"
+  },
+  {
+    "action" : "nibMenu_tab2:",
+    "hidden" : false,
+    "input" : "2",
+    "modifiers" : 1,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Tab 2"
+  },
+  {
+    "action" : "nibMenu_tab3:",
+    "hidden" : false,
+    "input" : "3",
+    "modifiers" : 1,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Tab 3"
+  },
+  {
+    "action" : "nibMenu_tab4:",
+    "hidden" : false,
+    "input" : "4",
+    "modifiers" : 1,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Tab 4"
+  },
+  {
+    "action" : "nibMenu_tab5:",
+    "hidden" : false,
+    "input" : "5",
+    "modifiers" : 1,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Tab 5"
+  },
+  {
+    "action" : "nibMenu_tab6:",
+    "hidden" : false,
+    "input" : "6",
+    "modifiers" : 1,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Tab 6"
+  },
+  {
+    "action" : "nibMenu_tab7:",
+    "hidden" : false,
+    "input" : "7",
+    "modifiers" : 1,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Tab 7"
+  },
+  {
+    "action" : "nibMenu_tab8:",
+    "hidden" : false,
+    "input" : "8",
+    "modifiers" : 1,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Tab 8"
+  },
+  {
+    "action" : "arrangeInFront:",
+    "hidden" : false,
+    "modifiers" : 0,
+    "path" : [
+      "Window"
+    ],
+    "title" : "Bring All to Front"
+  },
+  {
+    "action" : "showHelp:",
+    "hidden" : false,
+    "input" : "?",
+    "modifiers" : 1,
+    "path" : [
+      "Help"
+    ],
+    "title" : "Betternotes Help"
+  }
+]

@@ -1,0 +1,21 @@
+Betternotes
+Copyright (c) Matyas Rathonyi
+
+Unless a file or this notice says otherwise, the files in this repository are licensed under the Mozilla Public
+License 2.0 (LICENSE).
+
+Third-party work in this repository, each under its own licence:
+
+- Vendor/SwiftMath: SwiftMath 1.7.3 (https://github.com/mgriebling/SwiftMath), MIT License, Copyright (c) 2023
+  Computer Inspirations. Full text: Vendor/SwiftMath/LICENSE. Changes: Vendor/SwiftMath/VENDORED.md.
+- Vendor/SwiftMath/Sources/SwiftMath/mathFonts.bundle/latinmodern-math.otf: Latin Modern Math, GUST Font License
+  (LaTeX Project Public License 1.3c with a naming request). Full text: GUST-FONT-LICENSE.txt in the same folder.
+  The font is unmodified.
+- NibKit/Sources/NibFormat/FractionalIndex.swift implements the same key scheme as the CC0 fractional-indexing
+  package. No code was copied; listed for clarity.
+
+App/System/Acknowledgements.txt is the list the app itself carries. It also names Yjs and lib0 (MIT), which only
+builds that include the importer contain.
+
+Product names are trademarks of their owners. Betternotes is not affiliated with or endorsed by any company named in
+this repository.

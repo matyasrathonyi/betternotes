@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Merged with the generated Info.plist (GENERATE_INFOPLIST_FILE). Bump CURRENT_PROJECT_VERSION
+	     whenever NSUbiquitousContainers changes, or Files and Finder keep the old folder settings. -->
+	<key>NibICloudContainer</key>
+	<string>$(NIB_ICLOUD_CONTAINER)</string>
+	<!-- The commit a device build was made from (NIB_COMMIT, set by the device install
+	     scripts); empty in other builds. Read only by those scripts. -->
+	<key>NibCommit</key>
+	<string>$(NIB_COMMIT)</string>
+	<key>NSUbiquitousContainers</key>
+	<dict>
+		<key>iCloud.com.matyasrathonyi.nib</key>
+		<dict>
+			<key>NSUbiquitousContainerIsDocumentScopePublic</key>
+			<true/>
+			<key>NSUbiquitousContainerName</key>
+			<string>Betternotes</string>
+			<key>NSUbiquitousContainerSupportedFolderLevels</key>
+			<string>Any</string>
+		</dict>
+	</dict>
+	<!-- nib:// links (widget), Handoff of an open notebook, Home Screen quick actions. -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.matyasrathonyi.nib</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>nib</string>
+			</array>
+		</dict>
+	</array>
+	<!-- Recording continues while Nib is in the background or the screen is locked. -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+	</array>
+	<key>NSUserActivityTypes</key>
+	<array>
+		<string>com.matyasrathonyi.nib.openNotebook</string>
+	</array>
+	<key>UTExportedTypeDeclarations</key>
+	<array>
+		<dict>
+			<key>UTTypeIdentifier</key>
+			<string>com.matyasrathonyi.nib.notebook</string>
+			<key>UTTypeDescription</key>
+			<string>Betternotes Notebook</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>com.apple.package</string>
+				<string>public.content</string>
+			</array>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>nibnote</string>
+				</array>
+			</dict>
+		</dict>
+		<dict>
+			<key>UTTypeIdentifier</key>
+			<string>com.matyasrathonyi.nib.template</string>
+			<key>UTTypeDescription</key>
+			<string>Betternotes Template</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.data</string>
+				<string>public.content</string>
+			</array>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>nibtemplate</string>
+				</array>
+			</dict>
+		</dict>
+	</array>
+	<!-- Document types the app reads but does not own. -->
+	<key>UTImportedTypeDeclarations</key>
+	<array>
+		<!-- Markdown, for systems that do not declare it (Word documents are declared by the system). -->
+		<dict>
+			<key>UTTypeIdentifier</key>
+			<string>net.daringfireball.markdown</string>
+			<key>UTTypeDescription</key>
+			<string>Markdown Document</string>
+			<key>UTTypeConformsTo</key>
+			<array>
+				<string>public.plain-text</string>
+			</array>
+			<key>UTTypeTagSpecification</key>
+			<dict>
+				<key>public.filename-extension</key>
+				<array>
+					<string>md</string>
+					<string>markdown</string>
+				</array>
+				<key>public.mime-type</key>
+				<array>
+					<string>text/markdown</string>
+				</array>
+			</dict>
+		</dict>
+	</array>
+	<!-- The notebook import: BGContinuedProcessingTask identifiers (App/Library/LibraryImport.swift). -->
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.matyasrathonyi.nib.import.*</string>
+	</array>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Betternotes Notebook</string>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>LSHandlerRank</key>
+			<string>Owner</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>com.matyasrathonyi.nib.notebook</string>
+			</array>
+			<key>LSTypeIsPackage</key>
+			<true/>
+		</dict>
+		<!-- Shared custom templates; RootView hands them to TemplateLibrary.receive. -->
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Betternotes Template</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Owner</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>com.matyasrathonyi.nib.template</string>
+			</array>
+		</dict>
+		<!-- "Open in Nib" from Files and the share sheet for PDFs and images; each becomes a
+		     new notebook (the library's onOpenURL imports it and deletes the Inbox copy). -->
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>PDF Document</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Alternate</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>com.adobe.pdf</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Image</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Alternate</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>public.image</string>
+			</array>
+		</dict>
+		<!-- Word and Markdown files become text documents (App/Library/LibraryStore+TextImport.swift). -->
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Word Document</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Alternate</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>org.openxmlformats.wordprocessingml.document</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Markdown Document</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Alternate</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>net.daringfireball.markdown</string>
+			</array>
+		</dict>
+		<!-- Backup or folder-export ZIPs for the notebook import (a Betternotes backup ZIP is told apart by its contents
+		     and pointed to Restore). -->
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>ZIP Archive</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Alternate</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>public.zip-archive</string>
+			</array>
+		</dict>
+	</array>
+	<!-- Files opened from Files or the share sheet arrive in place (security scoped, required on macOS); the library imports a copy and never edits the original. -->
+	<!-- Export compliance: Nib uses only the encryption in Apple's OS (CryptoKit AES-GCM and HKDF, CommonCrypto
+	     PBKDF2, the Keychain) for the notebook lock, and no network. Recheck before adding any other crypto. -->
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+	<key>UIFileSharingEnabled</key>
+	<true/>
+</dict>
+</plist>

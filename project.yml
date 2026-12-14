@@ -1,0 +1,236 @@
+name: Nib
+options:
+  bundleIdPrefix: com.matyasrathonyi
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    DEVELOPMENT_TEAM: JFQ7SS546W
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.1.0"
+    # Bump when NSUbiquitousContainers in Config/Info.plist changes (Files and Finder cache it per build).
+    CURRENT_PROJECT_VERSION: "5"
+# NIB_ICLOUD_CONTAINER and NIB_ENTITLEMENTS come from Config/Base.xcconfig (a local iCloud.xcconfig turns iCloud on).
+configFiles:
+  Debug: Config/Base.xcconfig
+  Release: Config/Base.xcconfig
+packages:
+  NibKit:
+    path: NibKit
+  # Math typesetting in Markdown notes, vendored and trimmed (Vendor/SwiftMath/VENDORED.md).
+  SwiftMath:
+    path: Vendor/SwiftMath
+targets:
+  Nib:
+    type: application
+    platform: iOS
+    supportedDestinations: [iOS, macCatalyst]
+    sources:
+      - path: App
+        excludes:
+          - "**/README.md"
+      # The Mac's app menu, About and Dock read CFBundleName, which is PRODUCT_NAME ("Nib") and which a generated
+      # Info.plist does not let a key override; this localized name says Betternotes on the Mac only.
+      - path: Config/MacName
+        destinationFilters: [macCatalyst]
+    dependencies:
+      - package: NibKit
+        products: [NibFormat, NibStore, NibRender, NibEditing, NibInk, NibInkFile, NibShapes, NibSearch, NibPerf, NibStroke, NibImportModel, NibImportWording, NibOnboarding, NibHangProbe, NibDemoPlayback, NibWidgetData, NibTips, NibTextLayout, NibTextExchange, NibShareInbox, NibMarkdown, NibVault]
+      - package: SwiftMath
+        products: [SwiftMath]
+      # Linking it lets Xcode extract the App Intents metadata Shortcuts and Siri read.
+      - sdk: AppIntents.framework
+      # Home Screen widgets (iOS and iPadOS only; Catalyst builds leave the extension out).
+      - target: NibWidgets
+        destinationFilters: [iOS]
+      # Share sheet: Betternotes in the share sheet's app row on iPhone and iPad. iOS only like the
+      # widget: the Mac Catalyst build neither builds nor embeds it, so the Mac's signing is unchanged.
+      - target: NibShare
+        destinationFilters: [iOS]
+      # Quick Look: Files' and Finder's thumbnail and preview of a notebook
+      # package without the app. Built and embedded on iOS and on the Mac.
+      - target: NibThumbnail
+      - target: NibPreview
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.matyasrathonyi.nib
+        PRODUCT_NAME: Nib
+        # Nib.app, or Betternotes.app in the Mac App Store archive (NIB_MAC_BUNDLE_NAME, Config/Base.xcconfig).
+        "WRAPPER_NAME[sdk=macosx*]": $(NIB_MAC_BUNDLE_NAME).app
+        # iPhone and iPad: iPhone views ink and edits text documents.
+        # The Catalyst build is unchanged.
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: YES
+        DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        SWIFT_APPROACHABLE_CONCURRENCY: YES
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: Config/Info.plist
+        CODE_SIGN_ENTITLEMENTS: $(NIB_ENTITLEMENTS)
+        # Every Mac build is sandboxed (Mac App Store 2.4.5(i)); the Quick Look extensions do the same below.
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Config/Nib-Mac.entitlements
+        # Required by the Mac App Store; iOS ignores it.
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.productivity
+        INFOPLIST_KEY_CFBundleDisplayName: Betternotes
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        # Images popover, camera: requested by Nib's object tools.
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: "Add images from Photos to your notes."
+        INFOPLIST_KEY_NSCameraUsageDescription: "Take a photo and add it to your notes."
+        # Share sheet "Save Image" (Take Screenshot, crop share) adds an image to Photos.
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "Save images from your notes to Photos."
+        # Audio recording.
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "Record audio with your notes. Recordings stay in your notebooks on this device."
+        # Document lock: Face ID unlocks locked notebooks.
+        INFOPLIST_KEY_NSFaceIDUsageDescription: "Unlock your locked notebooks with Face ID."
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        # App icon: AppIconBeta (blueprint) on every build, AppIcon only on a production build, which passes
+        # NIB_APP_ICON=AppIcon (Config/Base.xcconfig). Both are .icon files in App/Icons.
+        ASSETCATALOG_COMPILER_APPICON_NAME: $(NIB_APP_ICON)
+        # The accent colour (#117BC5) app-wide (App/System/Colors.xcassets, NibPalette.swift).
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+      configs:
+        # NIB_INK compiles the frame ledger, the drawable ring, the field recorder and Mark Ink
+        # Problem. DEBUG has it; the device-only field build adds it to an
+        # optimised Release build; the App Store Release build never has it. Nib Ink itself is in every build.
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) DEBUG NIB_INK"
+  NibWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Widgets
+        excludes:
+          - "Info.plist"
+      # The Quick Note control's intent: in the app and here, as controls need.
+      - path: App/System/NewQuickNoteIntent.swift
+    dependencies:
+      # WidgetFavorites (NibWidgetData, Foundation only), the Favorites summary the app writes to the App
+      # Group container. NibInk (with NibStroke and NibInkFile) draws the Favorites empty state's Line and wash
+      # drawing. Never NibStore here: packages link statically, so the whole store was copied into the extension
+      # (field build: widget executable 7.8 MB with NibStore, 2.1 MB without).
+      - package: NibKit
+        products: [NibWidgetData, NibInk, NibStroke]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.matyasrathonyi.nib.widgets
+        CODE_SIGN_ENTITLEMENTS: $(NIB_WIDGET_ENTITLEMENTS)
+        PRODUCT_NAME: NibWidgets
+        INFOPLIST_FILE: Widgets/Info.plist
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Betternotes
+        # The app embeds it, so it lists the same device families.
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+        SKIP_INSTALL: YES
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        SWIFT_APPROACHABLE_CONCURRENCY: YES
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) NIB_WIDGETS"
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+  NibShare:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Share
+        excludes:
+          - "Info.plist"
+    dependencies:
+      # The hand-off only (Foundation). Never NibStore: the extension copies files and writes no library.
+      - package: NibKit
+        products: [NibShareInbox]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.matyasrathonyi.nib.share
+        CODE_SIGN_ENTITLEMENTS: $(NIB_SHARE_ENTITLEMENTS)
+        PRODUCT_NAME: NibShare
+        INFOPLIST_FILE: Share/Info.plist
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Betternotes
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+        SKIP_INSTALL: YES
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        SWIFT_APPROACHABLE_CONCURRENCY: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+  NibThumbnail:
+    type: app-extension
+    platform: iOS
+    supportedDestinations: [iOS, macCatalyst]
+    sources:
+      - path: QuickLook/Thumbnail
+        excludes:
+          - "Info.plist"
+    dependencies:
+      # The manifest, the first page's thumbnail and paper only. Never NibStore: the extension stays small.
+      - package: NibKit
+        products: [NibQuickLook]
+      - sdk: QuickLookThumbnailing.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.matyasrathonyi.nib.thumbnail
+        PRODUCT_NAME: NibThumbnail
+        INFOPLIST_FILE: QuickLook/Thumbnail/Info.plist
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Betternotes
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: YES
+        DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
+        # A Mac app extension must be sandboxed; on iOS it needs no entitlements.
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Config/NibQuickLook-Mac.entitlements
+        SKIP_INSTALL: YES
+        SWIFT_DEFAULT_ACTOR_ISOLATION: nonisolated
+        SWIFT_APPROACHABLE_CONCURRENCY: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+  NibPreview:
+    type: app-extension
+    platform: iOS
+    supportedDestinations: [iOS, macCatalyst]
+    sources:
+      - path: QuickLook/Preview
+        excludes:
+          - "Info.plist"
+    dependencies:
+      # The manifest, the first page's thumbnail and paper only. Never NibStore: the extension stays small.
+      - package: NibKit
+        products: [NibQuickLook]
+      - sdk: QuickLook.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.matyasrathonyi.nib.preview
+        PRODUCT_NAME: NibPreview
+        INFOPLIST_FILE: QuickLook/Preview/Info.plist
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Betternotes
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: YES
+        DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
+        # A Mac app extension must be sandboxed; on iOS it needs no entitlements.
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Config/NibQuickLook-Mac.entitlements
+        SKIP_INSTALL: YES
+        SWIFT_DEFAULT_ACTOR_ISOLATION: nonisolated
+        SWIFT_APPROACHABLE_CONCURRENCY: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
+  NibUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [NibUITests]
+    dependencies:
+      - target: Nib
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.matyasrathonyi.nib.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1,2"
+schemes:
+  Nib:
+    build:
+      targets:
+        Nib: all
+        NibUITests: [test]
+    test:
+      targets:
+        - NibUITests

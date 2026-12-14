@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generated from the masters in Design/Icons. Do not edit. -->
+<svg width="800" height="600" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="Notes" font-family="'LucidaGrande', 'Lucida Grande', sans-serif" font-weight="500" font-size="13px">
+        <rect x="0" y="0" width="800" height="600" fill="white"/>
+        <text id="template-version" fill="#505050" x="785.0" y="575.0" text-anchor="end">Template v.2.0</text>
+    </g>
+    <g id="Guides" stroke="rgb(39,170,225)" stroke-width="0.5px">
+        <path id="Capline-S" d="M18,76 l800,0" />
+        <path id="Baseline-S" d="M18,146 l800,0" />
+        <path id="Capline-M" d="M18,276 l800,0" />
+        <path id="Baseline-M" d="M18,346 l800,0" />
+        <path id="Capline-L" d="M18,476 l800,0" />
+        <path id="Baseline-L" d="M18,546 l800,0" />
+        <path id="left-margin-Regular-M" d="M40,256 l0,110" />
+        <path id="right-margin-Regular-M" d="M166,256 l0,110" />
+        <path id="left-margin-Semibold-M" d="M190,256 l0,110" />
+        <path id="right-margin-Semibold-M" d="M316,256 l0,110" />
+        <path id="left-margin-Bold-M" d="M340,256 l0,110" />
+        <path id="right-margin-Bold-M" d="M466,256 l0,110" />
+    </g>
+    <g id="Symbols">
+        <g id="Regular-M">
+            <path d="M151.98,311C151.98,313.41 150.03,315.36 147.63,315.36L58.38,315.36C55.97,315.36 54.02,313.41 54.02,311C54.02,308.59 55.97,306.64 58.38,306.64L147.63,306.64C150.03,306.64 151.98,308.59 151.98,311Z" />
+        </g>
+        <g id="Semibold-M">
+            <path d="M303.73,311C303.73,314.37 300.99,317.1 297.63,317.1L208.38,317.1C205.01,317.1 202.27,314.37 202.27,311C202.27,307.63 205.01,304.9 208.38,304.9L297.63,304.9C300.99,304.9 303.73,307.63 303.73,311Z" />
+        </g>
+        <g id="Bold-M">
+            <path d="M453.73,311C453.73,314.37 450.99,317.1 447.63,317.1L358.38,317.1C355.01,317.1 352.27,314.37 352.27,311C352.27,307.63 355.01,304.9 358.38,304.9L447.63,304.9C450.99,304.9 453.73,307.63 453.73,311Z" />
+        </g>
+    </g>
+</svg>

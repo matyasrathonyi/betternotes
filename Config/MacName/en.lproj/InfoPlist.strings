@@ -1,0 +1,2 @@
+/* The Mac app menu and About: the product name, not the Xcode product (Nib). */
+"CFBundleName" = "Betternotes";

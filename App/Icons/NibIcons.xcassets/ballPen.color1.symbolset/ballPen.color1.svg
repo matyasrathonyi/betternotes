@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generated from the masters in Design/Icons. Do not edit. -->
+<svg width="800" height="600" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="Notes" font-family="'LucidaGrande', 'Lucida Grande', sans-serif" font-weight="500" font-size="13px">
+        <rect x="0" y="0" width="800" height="600" fill="white"/>
+        <text id="template-version" fill="#505050" x="785.0" y="575.0" text-anchor="end">Template v.2.0</text>
+    </g>
+    <g id="Guides" stroke="rgb(39,170,225)" stroke-width="0.5px">
+        <path id="Capline-S" d="M18,76 l800,0" />
+        <path id="Baseline-S" d="M18,146 l800,0" />
+        <path id="Capline-M" d="M18,276 l800,0" />
+        <path id="Baseline-M" d="M18,346 l800,0" />
+        <path id="Capline-L" d="M18,476 l800,0" />
+        <path id="Baseline-L" d="M18,546 l800,0" />
+        <path id="left-margin-Regular-M" d="M40,256 l0,110" />
+        <path id="right-margin-Regular-M" d="M166,256 l0,110" />
+        <path id="left-margin-Semibold-M" d="M190,256 l0,110" />
+        <path id="right-margin-Semibold-M" d="M316,256 l0,110" />
+        <path id="left-margin-Bold-M" d="M340,256 l0,110" />
+        <path id="right-margin-Bold-M" d="M466,256 l0,110" />
+    </g>
+    <g id="Symbols">
+        <g id="Regular-M">
+            <path d="M99.06,337.25L72.92,350.94C71.98,351.44 71.16,352.18 70.16,352.54C68.84,353.03 67.31,352.74 66.25,351.69C65.19,350.63 64.91,349.09 65.39,347.78C65.76,346.78 66.5,345.96 67,345.02L80.69,318.88Z" />
+        </g>
+        <g id="Semibold-M">
+            <path d="M249.06,337.25L222.92,350.94C221.98,351.44 221.16,352.18 220.16,352.54C218.84,353.03 217.31,352.74 216.25,351.69C215.19,350.63 214.91,349.09 215.39,347.78C215.76,346.78 216.5,345.96 217,345.02L230.69,318.88Z" />
+        </g>
+        <g id="Bold-M">
+            <path d="M399.06,337.25L372.92,350.94C371.98,351.44 371.16,352.18 370.16,352.54C368.84,353.03 367.31,352.74 366.25,351.69C365.19,350.63 364.91,349.09 365.39,347.78C365.76,346.78 366.5,345.96 367,345.02L380.69,318.88Z" />
+        </g>
+    </g>
+</svg>

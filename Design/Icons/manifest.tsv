@@ -1,0 +1,250 @@
+name	meaning	used in	replaces	designer	status
+ballPen	Ball pen: round back, clip, cone with a rounded ball point	Pen popover type tile Ball Pen (ToolPopovers penType); writing sub-tool button while the pen type is Ball (ToolOptionsBar)	nib.ballPen	tools	final
+fountainPen	Fountain pen: barrel and a flared nib with breather hole and slit	Writing sub-tool Pen; pen type tile Fountain Pen; squeeze palette; eraser filter rows; Delete Specific Items Pen row; About badge	nib.fountainPen; pencil.tip (Delete Specific Items, About)	tools	final
+brushPen	Brush pen: slim handle, ferrule, teardrop bristle tip	Pen popover type tile Brush Pen; writing sub-tool button while the pen type is Brush (ToolState.PenType.symbol)	SF paintbrush.pointed	tools	final
+pencil	Pencil: flat back, ferrule line, straight cone, solid graphite	Writing sub-tool Pencil; squeeze palette; eraser filter rows; Delete Specific Items Pencil row	nib.pencil; pencil (Delete Specific Items)	tools	final
+highlighter	Highlighter: wide body, collar, flat chisel lying on the baseline	Writing sub-tool Highlighter; squeeze palette; eraser filter rows; Delete Specific Items Highlighter row; text Highlight button and menus	nib.highlighter; highlighter	tools	final
+marker	Marker: wide body, collar, blunt round tip	Not referenced in App/ today; reserved for a marker pen type	nib.marker	tools	final
+writing	Writing tools group: the fountain pen writing a wave	Tool row Writing; toolbar customization list; sticky bar Handwriting in Note; audio player Note Replay	nib.writing; pencil.and.scribble	tools	final
+tape	Tape: strip on the writing diagonal with torn ends	Writing sub-tool Tape; squeeze palette; eraser filter rows; Delete Specific Items Tape row	nib.tape; bandage	tools	final
+eyedropper	Eyedropper: bulb, collar bar, glass tube, point	Colour picker Eyedropper button (ColorPickerPage)	SF eyedropper	tools	final
+eraserTool	Eraser (standard): block with band, clean baseline from the contact corner	Tool row Eraser; squeeze palette; Eraser Style tile Standard; eraser style button in the options bar	nib.eraserTool; SF eraser	tools	final
+eraserPrecision	Precision eraser: the baseline is cut under the corner (wider gap after review)	Eraser Style tile Precision (ToolPopoverController.eraserSymbol)	SF eraser.fill	tools	final
+eraserStroke	Stroke eraser: the baseline is dashed (whole strokes go)	Eraser Style tile Stroke (ToolPopoverController.eraserSymbol)	SF eraser.line.dashed	tools	final
+lasso	Lasso (freehand): dashed loop, rope with a knot and tail	Tool row Lasso; squeeze palette; Lasso Type tile Freehand (LassoOptionsPage)	nib.lasso; SF lasso	tools	final
+lassoRect	Rectangular lasso: dashed rounded rectangle with the same rope	Lasso Type tile Rectangular (LassoOptionsPage)	SF rectangle.dashed	tools	final
+laser	Laser pointer: pen-like body with a button, beam to a dot with rays	Tool row Laser Pointer	nib.laser	tools	final
+laserDot	Laser dot mode: solid dot inside a dashed glow	Laser popover mode tile Dot (ToolPopovers buildLaser)	nib.laserDot	tools	final
+laserLine	Laser line mode: dot with a trail that fades into dashes	Laser popover mode tile Line (ToolPopovers buildLaser)	nib.laserLine	tools	final
+shapes	Shapes: triangle over a square and a circle	Tool row Shapes	nib.shapes	tools	final
+drawShape	Draw Shape: the ball pen beside the circle it drew	Writing sub-tool row Draw Shape	nib.drawShape	tools	final
+editShape	Edit shape: curve through three nodes	Object bar Edit Shape (ObjectBar.editShapeGlyph)	nib.editShape (ObjectBar.drawnGlyph)	tools	final
+stroke	Change stroke: thin line over a thick rounded bar	Object bar Change Stroke; Shape tool Thickness menu	nib.stroke; line.3.horizontal (Shape tool Thickness)	tools	final
+lineSolid	Solid line style sample	Stroke Settings style tile Solid (ToolPopovers)	nib.lineSolid; minus (line style Solid)	tools	final
+lineDashed	Dashed line style sample	Stroke Settings style tile Dashed	nib.lineDashed; ellipsis (line style Dashed)	tools	final
+lineDotted	Dotted line style sample	Stroke Settings style tile Dotted	nib.lineDotted; circle.dotted (line style Dotted)	tools	final
+colorSlot	Add colour slot: dashed ring with a plus	Tool options bar Add Slot (ToolOptionsBar.addSlotGlyph and the options.addSlot button)	ToolOptionsBar.addSlotGlyph; plus.circle.dashed	tools	final
+sliders	Settings and options: two tracks with knobs	Stroke Settings header; colour picker Settings; eraser Tool Options in the options bar; Library menu Settings; Toolbar Customization; Shape Style and Sticky Note Style buttons	nib.sliders; switch.2; slider.horizontal.3; gearshape (Shape Style, Sticky Note Style)	tools	final
+text	Text tool: place a text box	Tool row (Text)	nib.text	chrome	final
+stickyNote	Sticky Note tool: add a sticky note	Tool row (Sticky Note); Delete Specific Items (Sticky Notes); board blueprint and panel rows	nib.stickyNote; note.text	chrome	final
+sticker	Elements: stickers and saved elements	Tool row (Elements); Delete Specific Items (Elements)	nib.sticker; face.smiling (Delete Specific Items)	chrome	final
+image	Image tool: insert a photo or file	Tool row (Image); Add Page (Image); image source and board and text doc menus (Photos); Delete Specific Items (Images); export Image card; image placeholder	nib.image; photo; photo.on.rectangle; photo.on.rectangle.angled	chrome	final
+record	Record audio: microphone on a stand	Tool row (Record); New panel Quick Record; text doc toolbar Record	nib.record; mic	chrome	final
+accessories	Accessories: ruler, zoom window, time keeper, recordings	Tool row (Accessories)	nib.accessories	chrome	final
+audio	Recordings: show the notebook's audio recordings	Accessory row (Show Recordings); audio list rows	waveform	chrome	final
+sidebar	Show or hide the pages sidebar	Top bar left; More panel (Sidebar side); sidebar Show As menu; Library, board and text doc sidebars	nib.sidebar; sidebar.left	chrome	final
+search	Search the notebook	Top bar left; Library search; Move sheet search field	nib.search; magnifyingglass	chrome	final
+pageText	Page Text: on-device handwriting to text for the page	Top bar left	nib.pageText	chrome	final
+editingMode	Editing Mode: switch between editing and read only	Top bar left	nib.editingMode	chrome	final
+addPage	Add a page	Top bar right; page menu (Add Page After)	nib.addPage; doc.badge.plus	chrome	final
+home	Home: close the notebook and go to the library	Tab row, leading	nib.home	chrome	final
+arrow.uturn.backward	Undo	Undo capsule, top left	arrow.uturn.backward	chrome	final
+arrow.uturn.forward	Redo	Undo capsule, top left	arrow.uturn.forward	chrome	final
+square.and.arrow.up	Share or export	Top bar right (Share); page menu Export; image menu Share Image; audio row Share	square.and.arrow.up	chrome	final
+ellipsis.circle	More options	Top bar right (More); object bars (More); sidebar actions (More); Library More; board and text doc More	ellipsis.circle	chrome	final
+square.and.arrow.down	Import a file	Add Page panel (Import); template menu (Import)	square.and.arrow.down	chrome	final
+duplicate	Duplicate the selection or page	Object bars, page menu, library and board menus, library selection bar (Duplicate)	plus.square.on.square	chrome	final
+doc.on.doc	Copy	Object bars and menus (Copy); page menu and More panel (Copy Page); sidebar actions (Copy); lock views (Copy recovery key)	doc.on.doc; square.on.square	chrome	final
+doc.on.clipboard	Paste	Object menu (Paste; solid for Paste and Match Style); page menu and More panel (Paste Page)	doc.on.clipboard; doc.on.clipboard.fill	chrome	final
+scissors	Cut	Object bars and menus (Cut)	scissors	chrome	final
+trash	Delete or move to Trash	Object bars (Delete); page menu, More panel, sidebar (Move to Trash); comments; audio rows	trash	chrome	final
+lock	Lock or locked object	Object bars (Lock, Unlock state); lasso menu (Lock); library item menu Lock; lock views (password mode, solid)	lock; lock.fill	chrome	final
+lock.open	Unlock	Locked object More menu (Unlock); library item menu Unlock	lock.open	chrome	final
+bookmark	Favorite or bookmark a page (solid = bookmarked)	More panel (Add to / Remove from Favorites); page menu (Bookmark Page); thumbnail ribbon (solid = bookmarked)	bookmark; bookmark.fill; NotebookMarks.thumbnailRibbon	chrome	final
+bookmark.slash	Remove bookmark	Page menu (Remove Bookmark)	bookmark.slash	chrome	final
+rotate.right	Rotate page clockwise	More panel (Rotate Page, 90 right); sidebar actions (Rotate)	rotate.right	chrome	final
+rotate.left	Rotate page counterclockwise	Page menu (Rotate); Rotate Page panel (90 left)	rotate.left	chrome	final
+arrow.trianglehead.2.clockwise	Rotate 180 degrees; rotate handle	Rotate Page panel (180); selection rotate handle	arrow.trianglehead.2.clockwise; arrow.triangle.2.circlepath	chrome	final
+list.bullet.indent	Outline: add a page to the outline	More panel and page menu (Add Page to Outline); pages sidebar Outline segment; text doc sidebar outline segment	list.bullet.indent; TextDocSidebar.outlineGlyph	chrome	final
+list.bullet	Bulleted list	Text bar (List); text style bar (Bulleted); text doc Format panel; Library view mode (List)	list.bullet	chrome	final
+text.alignleft	Align text left	Text bar alignment button; Align and Spacing menu	text.alignleft	chrome	final
+text.aligncenter	Center text	Text bar alignment button; Align and Spacing menu	text.aligncenter	chrome	final
+text.alignright	Align text right	Text bar alignment button; Align and Spacing menu	text.alignright	chrome	final
+text.justify	Justify text	Text bar alignment button; Align and Spacing menu	text.justify	chrome	final
+align.horizontal.left	Align objects left	Object bar Align menu	align.horizontal.left	chrome	final
+align.horizontal.center	Align objects center	Object bar Align menu	align.horizontal.center	chrome	final
+align.horizontal.right	Align objects right	Object bar Align menu	align.horizontal.right	chrome	final
+align.vertical.top	Align objects top	Object bar Align menu	align.vertical.top	chrome	final
+align.vertical.center	Align objects middle	Object bar Align menu	align.vertical.center	chrome	final
+align.vertical.bottom	Align objects bottom	Object bar Align menu	align.vertical.bottom	chrome	final
+character.cursor.ibeam	Edit text or a name: a text field with an I-beam cursor	Rename in board, audio, editor tab, outline, text doc and template group menus; text and sticky menus (Edit Text); lasso bar (Edit Handwriting)	character.cursor.ibeam; pencil (Rename rows)	library (drawn as rename), merged by review	final
+textformat	Font and text format	Text bar (Font); text More menu (Format); Delete Specific Items (Text)	textformat	chrome	final
+text.cursor	Convert to text	Convert menu (Text)	text.cursor	chrome	final
+character.textbox	Convert handwriting	Lasso menu (Convert)	character.textbox	chrome	final
+x.squareroot	Convert to math	Convert menu (Math)	x.squareroot	chrome	final
+square.3.layers.3d.top.filled	Bring to front	Lasso More menu (Front)	square.3.layers.3d.top.filled	chrome	final
+square.3.layers.3d.bottom.filled	Send to back	Lasso More menu (Back)	square.3.layers.3d.bottom.filled	chrome	final
+crop	Crop an image	Image More menu (Crop)	crop	chrome	final
+arrow.counterclockwise	Reset crop	Crop bar (Reset Crop)	arrow.counterclockwise	chrome	final
+viewfinder	Transform or resize the selection	Lasso bar (Transform); image menu (Resize)	viewfinder	chrome	final
+camera.viewfinder	Take a screenshot of the selection	Lasso More menu (Take Screenshot)	camera.viewfinder	chrome	final
+doc.viewfinder	Scan documents: a text page inside viewfinder corners	Add Page panel, New panel and board Add panel (Scan Documents)	doc.viewfinder	library (alternative chosen over chrome)	final
+paintpalette	Colour of an object	Shape and image menus (Color); board Background Color; library folder Edit; template Customize colors	paintpalette (except the More panel Change Template row)	chrome	final
+link	Add or edit a link	Text, shape and image menus (Link)	link	chrome	final
+square.slash	Text box style (border and fill)	Text bar and text tool options (Text Box Style)	square.slash	chrome	final
+heart.text.square	Save text options as default	Text tool options (Save as default)	heart.text.square	chrome	final
+pin	Pin the text tool (solid = pinned)	Text tool options (Pin Text Tool)	pin; pin.fill	chrome	final
+star.square.on.square	Create an element from the selection	Lasso and sticky More menus (Create Element)	star.square.on.square	chrome	final
+camera	Take a photo	Add Page panel (Take Photo); image picker camera cell	camera	chrome	final
+printer	Print	Share panel (Print)	printer	chrome	final
+arrow.up.doc	Add page before; export this page	Page menu (Add Page Before); Share panel (Export This Page); sidebar actions (Export)	arrow.up.doc	chrome	final
+arrow.up.document.on.clipboard	Export all pages	Share panel (Export All)	arrow.up.document.on.clipboard	chrome	final
+macwindow	A window	Sidebar Show As (Window); Presentation (Present from This Window)	macwindow	chrome	final
+macwindow.badge.plus	Open in a new window	Tab menu, page menu, library item menu and board menu (Open in New Window)	macwindow.badge.plus; square.split.2x1	chrome	final
+xmark.square	Close other tabs	Tab menu (Close Other Tabs)	xmark.square	chrome	final
+xmark.rectangle.portrait	Clear page	Page menu (Clear Page); More panel (Clear Page)	xmark.rectangle.portrait; doc.badge.ellipsis	chrome	final
+arrow.right.square	Go to page; move right	More panel (Go to Page); zoom window bar (Move Right)	arrow.right.square (Go to Page, Move Right)	chrome	final
+arrow.left.square	Move left	Zoom window bar (Move Left)	arrow.left.square	chrome	final
+arrow.up.and.down.text.horizontal	Scrolling direction	More panel (Scrolling Direction); text style menu	arrow.up.and.down.text.horizontal	chrome	final
+minus.circle	Remove a colour	Colour slot menu (Remove Colour)	minus.circle	chrome	final
+mic.badge.plus	New recording	Audio sidebar (Record)	mic.badge.plus	chrome	final
+record.circle	Recording in progress	Audio pill and audio list, recording state (solid shown)	record.circle	chrome	final
+play	Play	Audio pill, audio list, audio player, time keeper (solid shown, like SF .fill)	play.fill	chrome	final
+pause	Pause	Audio pill, audio list, time keeper (solid shown, like SF .fill)	pause.fill	chrome	final
+stop	Stop recording	Audio pill; recordings (solid shown, like SF .fill)	stop.fill	chrome	final
+pause.circle	Playing row in the audio list (pause)	Audio list row while playing (solid shown, like SF .fill)	pause.circle.fill	chrome	final
+waveform.circle	Recording row in the audio list	Audio list row while recording (solid shown, like SF .fill)	waveform.circle.fill	chrome	final
+gobackward.10	Back 10 seconds	Audio player	gobackward.10	chrome	final
+goforward.10	Forward 10 seconds	Audio player	goforward.10	chrome	final
+text.bubble	Comment (solid = has a comment)	Sticky bar (Comment); More panel (Show Resolved Comments); comment marker	text.bubble; text.bubble.fill	chrome	final
+checkmark.bubble	Resolved comment	Comment marker (resolved)	checkmark.bubble.fill	chrome	final
+arrow.up.left.and.arrow.down.right	Expand: a sticky note, or the Elements picker to full screen	Sticky bar (Expand); Elements picker corner button (open full screen)	arrow.up.left.and.arrow.down.right; rectangle.split.2x1 (Elements corner button)	chrome	final
+arrow.down.right.and.arrow.up.left	Collapse a sticky note	Sticky bar (Collapse)	arrow.down.right.and.arrow.up.left	chrome	final
+square.resize	Sticky note size	Sticky More menu (Size)	square.resize	chrome	final
+rectangle.portrait	Sticky note shape	Sticky More menu (Shape)	rectangle.portrait	chrome	final
+increase.indent	Indent	Zoom window bar (Indent)	increase.indent	chrome	final
+decrease.indent	Outdent	Zoom window bar (Outdent)	decrease.indent	chrome	final
+ruler	Ruler accessory	Accessory row (Ruler)	ruler	chrome	final
+timer	Time keeper accessory	Accessory row (Time Keeper)	timer	chrome	final
+rectangle.and.text.magnifyingglass	Zoom window accessory	Accessory row (Zoom Window)	rectangle.and.text.magnifyingglass	chrome	final
+presenter	Presentation mode	Share panel (Presentation Mode card)	nib.presenter (new)	chrome	final
+rectangle.on.rectangle	Mirror entire screen	Presentation Mode (Mirror Entire Screen)	rectangle.on.rectangle	chrome	final
+rectangle.inset.filled.on.rectangle	Mirror presenter page	Presentation Mode (Mirror Presenter Page)	rectangle.inset.filled.on.rectangle	chrome	final
+rectangle.portrait.on.rectangle.portrait	Mirror full page	Presentation Mode (Mirror Full Page)	rectangle.portrait.on.rectangle.portrait	chrome	final
+page.objects	Page items: delete specific items	Editor and board More panel (Delete Specific Items)	square.grid.2x2 (Delete Specific Items rows)	chrome	final
+template	Page template and lined paper: rules from edge to edge	More panel (Change Template); Change Template menu; template menu (Current Template, Lined); Add Page (More from Templates)	paintpalette (More panel Change Template); doc.text.image; doc (Current Template, More from Templates); line.3.horizontal (Lined)	chrome, redrawn by review	final
+template.grid	Grid paper	Template menu (Grid)	squareshape.split.3x3	chrome	final
+template.dotted	Dotted paper	Template menu (Dotted)	circle.grid.3x3	chrome	final
+template.cornell	Cornell paper	Template menu (Cornell)	rectangle.split.2x1	chrome	final
+addPage.recentTemplates	Recently used templates	Add Page panel (Recent templates)	nib.addPage.recentTemplates (new)	chrome	final
+notebook	Notebook document kind	New panel Notebook; library cover placeholder; search results; export Nib card	rectangle.portrait (New panel); book.closed (in app)	library	final
+textdoc	Text document kind: a paragraph of inset lines	New panel Text Document	doc.text (New panel)	library, redrawn by review on the shared page	final
+whiteboard	Whiteboard document kind	New panel Whiteboard; board sidebar segment (Boards)	rectangle.grid.3x2; BoardsSidebar.boardsGlyph	library	final
+studyset	Study Set (flashcards) document kind	New panel Study Set	rectangle.stack (NewPanel only)	library	final
+library	The library of all documents	Library empty state No Documents Yet; proposed for the Move sheet root	doc.on.doc (LibraryView empty state only)	library	final
+quicknote	QuickNote	New panel QuickNote	square.and.pencil	library	final
+folder	Folder (solid = active folder)	New panel Folder; library sidebar Documents (solid = active); Move sheet rows; Files item in image, import, board and text doc menus; Elements Add GIF from Files	folder; folder.fill	library	final
+folder.badge.plus	New folder or new template group	Move sheet; Template gallery Create New Group; intents	folder.badge.plus	library	final
+move	Move to another folder or notebook: a folder with an arrow	Library selection bar Move; library item and board menus Move / Move to...; page menu Move to...; pages sidebar select bar Move; Move to a Different Folder	rectangle.portrait.and.arrow.right; arrowshape.turn.up.right; arrow.right.square (Move rows only); folder (Move to a Different Folder)	library	final
+rectangle.stack	Open Tabs	Library menu Open Tabs	rectangle.stack (Open Tabs only)	library	final
+rectangle.on.rectangle.angled	Convert to Whiteboard	Library item menu and pages sidebar select bar (Convert to Whiteboard)	rectangle.on.rectangle.angled; rectangle.dashed (Convert to Whiteboard)	library	final
+star	Favourite (solid = favourited)	Item favourite toggle; No Favorites empty state	star; star.fill	library	final
+favorites	Favorites section (starred documents and bookmarked pages)	Library sidebar Favorites	bookmark + star.fill composite (SidebarIcon)	library	final
+square.grid.2x2	Grid view	Library and Trash view mode (Grid)	square.grid.2x2	library	final
+line.3.horizontal.decrease	Sort and filter	Library, Trash, Move sheet and folder sheet sort and filter	line.3.horizontal.decrease	library	final
+checkmark.circle	Select, resolve, mark as seen (solid = selected or resolved)	Library Select Items; Trash Select; pages sidebar Select Pages, Select Outlines, Mark as Seen; comment resolve button (solid when resolved)	checkmark.circle; checkmark.circle.fill (comment resolve button only)	library	final
+info.circle	About	Library menu About; hint toast; coach marks	info.circle	library	final
+exclamationmark.triangle	Warning (solid on the save badge)	Lock errors; Storage Unavailable; save status badge (warning, solid, tinted)	exclamationmark.triangle; exclamationmark.triangle.fill	library	final
+circle.grid.3x3	Background pattern	Board More panel Background Pattern	circle.grid.3x3	library	final
+square.on.square.dashed	Align objects	Editor and board More panel (Align Objects)	square.on.square.dashed; square.grid.2x2 (editor Align Objects)	library	final
+squareshape.split.3x3	Align to grid	Board More panel Align to Grid	squareshape.split.3x3	library	final
+point.3.connected.trianglepath.dotted	Flowchart blueprint	Board Add panel blueprint row	point.3.connected.trianglepath.dotted	library	final
+person	Icebreaker blueprint	Board Add panel blueprint row	person	library	final
+textStyle	Text style (bold B and italic I)	Text object bar and text tool menu (ObjectBar.textStyleGlyph)	nib.textStyle (drawn from system font)	library	final
+bold	Bold	Text doc Format panel; text bar and shape text menus (Bold)	bold	library	final
+italic	Italic	Text doc Format panel; text bar and shape text menus (Italic)	italic	library	final
+underline	Underline	Text doc Format panel; text bar and shape text menus (Underline)	underline	library	final
+strikethrough	Strikethrough	Text doc Format panel; text bar and shape text menus (Strikethrough)	strikethrough	library	final
+heading1	Heading 1 block	Text doc slash menu	H1 text glyph (TextDocPanels.icon)	library	final
+heading2	Heading 2 block	Text doc slash menu	H2 text glyph	library	final
+heading3	Heading 3 block	Text doc slash menu	H3 text glyph	library	final
+quote.opening	Quote block	Text doc slash menu	quote.opening	library	final
+list.number	Numbered list	Text doc slash menu and Format panel; text bar list menu (Numbered); pages sidebar (Sort by Page Number)	list.number	library	final
+toggleList	Toggle list	Text doc slash menu and Format panel	list.bullet.indent (text doc only; outline uses stay with chrome)	library	final
+checklist	Check list	Text doc slash menu and Format panel	checklist	library	final
+tablecells	Table: header row over two columns	Text doc slash menu; text doc toolbar Table	tablecells	library, redrawn by review (was a copy of the 3 x 3 grid)	final
+divider	Divider block	Text doc slash menu	minus (slash menu only)	library	final
+video	Video block (disabled)	Text doc slash menu	video	library	final
+list.bullet.rectangle	Table of contents block	Text doc slash menu	list.bullet.rectangle	library	final
+rectangle.split.3x1	Columns block	Text doc slash menu and Format panel	rectangle.split.3x1	library	final
+function	Block equation	Text doc slash menu	function	library	final
+chevron.left.forwardslash.chevron.right	Code block	Text doc slash menu (Code); export Nib Ink card	chevron.left.forwardslash.chevron.right; curlybraces (Nib Ink JSON card)	library	final
+calendar	Date	Text doc slash menu	calendar	library	final
+documentEditing	Document Editing settings: a page with two slider knobs	Editor and board More panel (Document Editing); Settings row (proposed)	slider.horizontal.below.rectangle	library, redrawn by review on the shared page	final
+handwriting	Handwriting Recognition settings	Settings row (proposed)	none (rows have no icon today)	library	final
+writingAids	Writing Aids settings (spellcheck)	Settings row (proposed)	none	library	final
+language	Language settings	Settings row (proposed)	none	library	final
+backup	Cloud & Backup, back up now	Settings row (proposed); Back Up Now	none	library	final
+restore	Restore from a backup	Cloud & Backup Restore row (proposed); Trash Recover	trash.slash (Trash Recover)	library	final
+troubleshooting	Troubleshooting settings	Settings row (proposed)	none	library	final
+snapshots	Snapshots (version history)	No Snapshots empty state; Snapshots row	clock.arrow.circlepath	library	final
+checkmark.shield	Recovered pages	No Recovered Pages empty state	checkmark.shield	library	final
+returnSquare	New line in the zoom window: a return arrow in a square, sibling of arrow.left.square	Zoom window bar (Return, ZoomWindow.returnSquare)	square + arrow.turn.down.left composite (ZoomWindow.returnSquare)	review	final
+exclamationmark.circle	Error (solid on the save badge)	Save status badge (error, solid, tinted)	exclamationmark.circle.fill	review	final
+textformat.size	Text size: a small and a large A	Text extras (Size)	textformat.size	review	final
+page	A blank page	Pages sidebar segment (Pages); template menu (blank paper)	doc (sidebar Pages tab; templateIcon default)	review	final
+doc.richtext	PDF: a page with a picture and text	Export sheet PDF card; text doc Export as PDF	doc.richtext	review	final
+transcripts	Transcripts: a page with lines and a microphone	Board and text doc sidebar segment (Transcripts)	BoardsSidebar.transcriptsGlyph	review	final
+key.horizontal	Recovery key	Lock views (Save Your Recovery Key; recovery key mode)	key.horizontal	review	final
+plus.circle	Add to the board	Whiteboard top bar Add (whiteboard.add)	plus.circle	review	final
+minimap	Board minimap: a frame with a dotted cross	Whiteboard minimap button	BoardChrome.minimapGlyph	review	final
+shapeAuto	Auto shape: a square and a circle	Shape tool sub-bar tile (ObjectsController+Shapes)	square.on.circle	review	final
+shapeElbow	Elbow connector: right-angled route between two points	Shape tool sub-bar tile (ObjectsController+Shapes)	arrow.turn.down.right	review	final
+shapeCurved	Curved connector: S curve between two points	Shape tool sub-bar tile (ObjectsController+Shapes)	point.topleft.down.to.point.bottomright.curvepath	review	final
+shapeRectangle	Rectangle	Shape tool sub-bar tile (ObjectsController+Shapes)	square (Shape tool)	review	final
+shapeEllipse	Ellipse	Shape tool sub-bar tile (ObjectsController+Shapes)	circle (Shape tool)	review	final
+shapeTriangle	Triangle	Shape tool sub-bar tile (ObjectsController+Shapes)	triangle	review	final
+shapeDiamond	Diamond	Shape tool sub-bar tile (ObjectsController+Shapes)	diamond	review	final
+shapeRoundedRect	Rounded rectangle	Shape tool sub-bar tile (ObjectsController+Shapes)	app	review	final
+checkmark	Done, chosen row	Crop bar Done, menus, colour picker, Move sheet, lists	spec: generic system affordance	review	keep-native
+xmark	Close	Tabs, sidebars, search, hints, audio pill, zoom window, time keeper, sheets	spec: generic system affordance	review	keep-native
+xmark.circle.fill	Clear a text field	Search fields, Move sheet, template controls	system field affordance	review	keep-native
+chevron.down / chevron.up / chevron.left / chevron.right / chevron.up.chevron.down	Disclosure, sort order, back and next, pop-up buttons	Everywhere (More Tools, tab menu, panels, settings, export sheet, accessories chevron)	spec: chevrons stay native	review	keep-native
+ellipsis	More, in system style menus	Sidebar header, zoom window options, audio row menu, board chrome, line style picker	spec: ellipsis in system menus	review	keep-native
+plus / minus	Add and decrease in steppers and lists	Popover steppers, page stack pull to add, sidebar new page, library add, template gallery, custom paper colours, More settings	generic system affordance	review	keep-native
+minus.circle.fill / plus.circle.fill / line.3.horizontal	List edit controls and reorder handle	Templates, paper colours, toolbar settings, document editing settings	system list editing affordance	review	keep-native
+checkmark.circle.fill / circle	Selection discs on thumbnails and rows	Pages sidebar, outline, board panels, Trash	system selection affordance (accent filled disc)	review	keep-native
+nosign	None	Fill colour None swatch	generic system affordance	review	keep-native
+applepencil	Apple Pencil	More panel (Pencil Only); Stylus & Palm Rejection rows (editor, board, settings)	spec: Apple hardware stays SF	review	keep-native
+apple.writing.tools	Apple Writing Tools	Text and sticky menus	spec: Apple feature glyph	review	keep-native
+faceid / touchid	Biometric unlock	Lock views (Use Face ID / Touch ID)	Apple feature glyph	review	keep-native
+ipad / iphone / laptopcomputer	Storage location on this device	Storage views	Apple hardware stays SF	review	keep-native
+icloud / icloud.and.arrow.up / icloud.and.arrow.down / exclamationmark.icloud / checkmark.icloud / icloud.slash / arrow.down.circle.dotted / person.crop.circle.badge.exclamationmark	iCloud state	Library item cloud badge, storage banners and views	Apple service glyphs	review	keep-native
+arrow.up.forward.square	Opens outside the app	About links	system external link affordance	review	keep-native
+book.closed / book / folder.badge.plus / magnifyingglass (App Shortcuts, home screen quick actions)	System surfaces outside Nib	NibIntents AppShortcuts; SystemRequests quick action	the system draws these from SF Symbol names	review	keep-native
+apple.logo / atom / book / briefcase / plusminus.circle / chart.bar / gearshape / building.2 / banknote / flask / graduationcap / scalemass / music.note / moon.stars / doc / paintpalette / face.smiling / safari / globe / slash.circle / chevron.left.forwardslash.chevron.right	Folder emblem choices	Folder sheet emblem picker	user content, not chrome (apple.logo is a brand mark)	review	keep-native
+heart / star / cloud / bolt / flag / note / cross / snow / rainbow / pin / ruler / book / backpack / medal / trophy / mug / clock / bubble / star.bubble / eraser / person.crop.square / photo.stack / pencil	Elements category tabs, placeholders and sticker content	Elements picker	sticker library content, not chrome	review	keep-native
+nib.	prefix test in NibGlyph.image	code only		review	not-an-icon
+nib.windowID	SceneStorage key	code only		review	not-an-icon
+nib.blockID	attributed string key	code only		review	not-an-icon
+nib.blockType	attributed string key	code only		review	not-an-icon
+nib.blockExtra	attributed string key	code only		review	not-an-icon
+nib.indent	attributed string key	code only		review	not-an-icon
+nib.checked	attributed string key	code only		review	not-an-icon
+nib.collapsed	attributed string key	code only		review	not-an-icon
+nib.inlineCode	attributed string key	code only		review	not-an-icon
+nib.inlineEquation	attributed string key	code only		review	not-an-icon
+nib.runExtra	attributed string key	code only		review	not-an-icon
+nib.runExtras	attributed string key	code only		review	not-an-icon
+nib.fontFamily	attributed string key	code only		review	not-an-icon
+nib.paragraph	attributed string key	code only		review	not-an-icon
+nib.selection	pasteboard type	code only		review	not-an-icon
+nib.ink	export format	code only		review	not-an-icon
+nib.library	PackageIO label (also nib.library-ui)	code only		review	not-an-icon
+nib.notebook	UTType identifier	code only		review	not-an-icon
+nib.whiteboard	PackageIO label	code only		review	not-an-icon
+nib.board	board.json format name	code only		review	not-an-icon
+nib.textdoc	PackageIO label	code only		review	not-an-icon
+nib.backup	PackageIO label nib.backup-write	code only		review	not-an-icon
+nib.restore	PackageIO label	code only		review	not-an-icon
+nib.snapshots	PackageIO label	code only		review	not-an-icon
+nib.migration	PackageIO label	code only		review	not-an-icon
+nib.conflicts	PackageIO label	code only		review	not-an-icon
+nib.template	template file format and PackageIO labels	code only		review	not-an-icon
+nib.lock.recovery.v1	lock recovery format id	code only		review	not-an-icon
+nib.search.index	search index format id	code only		review	not-an-icon
+nib.pencilFilter	GlyphArt entry no code references; recommend deleting it	code only		review	not-an-icon
+key / lasso (DebugScene)	debug scene only	code only		review	not-an-icon
+clear / number / paragraph / rectangle	identifiers that happen to match SF names (menu ids, block types, shape kinds)	code only		review	not-an-icon
+ColorPickerPage wheelGlyph / gridGlyph / addPresetGlyph; sticky colour square	colour swatches drawn in their own colours	code only		review	not-an-icon
+swatchpalette	Saved pen styles	Squeeze palette Saved Styles slot (SqueezePalette)	swatchpalette	review	keep-native

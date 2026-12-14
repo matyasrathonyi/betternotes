@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generated from the masters in Design/Icons. Do not edit. -->
+<svg width="800" height="600" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="Notes" font-family="'LucidaGrande', 'Lucida Grande', sans-serif" font-weight="500" font-size="13px">
+        <rect x="0" y="0" width="800" height="600" fill="white"/>
+        <text id="template-version" fill="#505050" x="785.0" y="575.0" text-anchor="end">Template v.2.0</text>
+    </g>
+    <g id="Guides" stroke="rgb(39,170,225)" stroke-width="0.5px">
+        <path id="Capline-S" d="M18,76 l800,0" />
+        <path id="Baseline-S" d="M18,146 l800,0" />
+        <path id="Capline-M" d="M18,276 l800,0" />
+        <path id="Baseline-M" d="M18,346 l800,0" />
+        <path id="Capline-L" d="M18,476 l800,0" />
+        <path id="Baseline-L" d="M18,546 l800,0" />
+        <path id="left-margin-Regular-M" d="M40,256 l0,110" />
+        <path id="right-margin-Regular-M" d="M166,256 l0,110" />
+        <path id="left-margin-Semibold-M" d="M190,256 l0,110" />
+        <path id="right-margin-Semibold-M" d="M316,256 l0,110" />
+        <path id="left-margin-Bold-M" d="M340,256 l0,110" />
+        <path id="right-margin-Bold-M" d="M466,256 l0,110" />
+    </g>
+    <g id="Symbols">
+        <g id="Regular-M">
+            <path d="M107.07,272.01L121.14,296.01C122.99,299.16 120.72,303.13 117.06,303.13L88.94,303.13C85.28,303.13 83.01,299.16 84.86,296.01L98.93,272.01C100.75,268.9 105.25,268.9 107.07,272.01Z" />
+        </g>
+        <g id="Semibold-M">
+            <path d="M257.07,272.01L271.14,296.01C272.99,299.16 270.72,303.13 267.06,303.13L238.94,303.13C235.28,303.13 233.01,299.16 234.86,296.01L248.93,272.01C250.75,268.9 255.25,268.9 257.07,272.01Z" />
+        </g>
+        <g id="Bold-M">
+            <path d="M407.07,272.01L421.14,296.01C422.99,299.16 420.72,303.13 417.06,303.13L388.94,303.13C385.28,303.13 383.01,299.16 384.86,296.01L398.93,272.01C400.75,268.9 405.25,268.9 407.07,272.01Z" />
+        </g>
+    </g>
+</svg>

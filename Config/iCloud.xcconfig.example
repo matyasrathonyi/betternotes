@@ -1,0 +1,4 @@
+// Copy to Config/iCloud.xcconfig (gitignored) to build Nib with iCloud Drive.
+// Bump CURRENT_PROJECT_VERSION in project.yml when NSUbiquitousContainers changes.
+NIB_ICLOUD_CONTAINER = iCloud.com.matyasrathonyi.nib
+NIB_ENTITLEMENTS = Config/Nib.entitlements

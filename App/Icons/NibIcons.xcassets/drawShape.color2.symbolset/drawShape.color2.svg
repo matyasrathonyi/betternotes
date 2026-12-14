@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generated from the masters in Design/Icons. Do not edit. -->
+<svg width="800" height="600" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="Notes" font-family="'LucidaGrande', 'Lucida Grande', sans-serif" font-weight="500" font-size="13px">
+        <rect x="0" y="0" width="800" height="600" fill="white"/>
+        <text id="template-version" fill="#505050" x="785.0" y="575.0" text-anchor="end">Template v.2.0</text>
+    </g>
+    <g id="Guides" stroke="rgb(39,170,225)" stroke-width="0.5px">
+        <path id="Capline-S" d="M18,76 l800,0" />
+        <path id="Baseline-S" d="M18,146 l800,0" />
+        <path id="Capline-M" d="M18,276 l800,0" />
+        <path id="Baseline-M" d="M18,346 l800,0" />
+        <path id="Capline-L" d="M18,476 l800,0" />
+        <path id="Baseline-L" d="M18,546 l800,0" />
+        <path id="left-margin-Regular-M" d="M40,256 l0,110" />
+        <path id="right-margin-Regular-M" d="M166,256 l0,110" />
+        <path id="left-margin-Semibold-M" d="M190,256 l0,110" />
+        <path id="right-margin-Semibold-M" d="M316,256 l0,110" />
+        <path id="left-margin-Bold-M" d="M340,256 l0,110" />
+        <path id="right-margin-Bold-M" d="M466,256 l0,110" />
+    </g>
+    <g id="Symbols">
+        <g id="Regular-M">
+            <path d="M145,337.25C145,347.4 136.77,355.63 126.63,355.63C116.48,355.63 108.25,347.4 108.25,337.25C108.25,327.1 116.48,318.88 126.63,318.88C136.77,318.88 145,327.1 145,337.25Z" />
+        </g>
+        <g id="Semibold-M">
+            <path d="M295,337.25C295,347.4 286.77,355.63 276.63,355.63C266.48,355.63 258.25,347.4 258.25,337.25C258.25,327.1 266.48,318.88 276.63,318.88C286.77,318.88 295,327.1 295,337.25Z" />
+        </g>
+        <g id="Bold-M">
+            <path d="M445,337.25C445,347.4 436.77,355.63 426.63,355.63C416.48,355.63 408.25,347.4 408.25,337.25C408.25,327.1 416.48,318.88 426.63,318.88C436.77,318.88 445,327.1 445,337.25Z" />
+        </g>
+    </g>
+</svg>

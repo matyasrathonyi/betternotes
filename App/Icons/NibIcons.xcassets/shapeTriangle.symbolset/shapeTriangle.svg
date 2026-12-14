@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Generated from the masters in Design/Icons. Do not edit. -->
+<svg width="800" height="600" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="Notes" font-family="'LucidaGrande', 'Lucida Grande', sans-serif" font-weight="500" font-size="13px">
+        <rect x="0" y="0" width="800" height="600" fill="white"/>
+        <text id="template-version" fill="#505050" x="785.0" y="575.0" text-anchor="end">Template v.2.0</text>
+    </g>
+    <g id="Guides" stroke="rgb(39,170,225)" stroke-width="0.5px">
+        <path id="Capline-S" d="M18,76 l800,0" />
+        <path id="Baseline-S" d="M18,146 l800,0" />
+        <path id="Capline-M" d="M18,276 l800,0" />
+        <path id="Baseline-M" d="M18,346 l800,0" />
+        <path id="Capline-L" d="M18,476 l800,0" />
+        <path id="Baseline-L" d="M18,546 l800,0" />
+        <path id="left-margin-Regular-M" d="M40,256 l0,110" />
+        <path id="right-margin-Regular-M" d="M166,256 l0,110" />
+        <path id="left-margin-Semibold-M" d="M190,256 l0,110" />
+        <path id="right-margin-Semibold-M" d="M316,256 l0,110" />
+        <path id="left-margin-Bold-M" d="M340,256 l0,110" />
+        <path id="right-margin-Bold-M" d="M466,256 l0,110" />
+    </g>
+    <g id="Symbols">
+        <g id="Regular-M">
+            <path d="M109.98,270.81L109.98,270.81L150.48,343.05C153.47,348.39 149.61,354.97 143.5,354.97L62.5,354.97C56.39,354.97 52.53,348.39 55.52,343.05L96.02,270.81C99.08,265.35 106.92,265.35 109.98,270.81ZM101.74,274.02L61.24,346.26C60.7,347.22 61.4,348.41 62.5,348.41L143.5,348.41C144.6,348.41 145.3,347.22 144.76,346.26L104.26,274.02C103.71,273.03 102.29,273.03 101.74,274.02Z" />
+        </g>
+        <g id="Semibold-M">
+            <path d="M261.13,270.16L261.13,270.17L301.63,342.41C305.11,348.62 300.62,356.28 293.5,356.28L212.5,356.28C205.38,356.28 200.89,348.62 204.37,342.41L244.87,270.16C248.43,263.82 257.57,263.82 261.13,270.16ZM252.89,274.66L212.39,346.9C212.34,346.98 212.4,347.09 212.5,347.09L293.5,347.09C293.6,347.09 293.66,346.98 293.61,346.9L253.12,274.66C253.06,274.57 252.94,274.57 252.89,274.66Z" />
+        </g>
+        <g id="Bold-M">
+            <path d="M411.13,270.16L411.13,270.17L451.63,342.41C455.11,348.62 450.62,356.28 443.5,356.28L362.5,356.28C355.38,356.28 350.89,348.62 354.37,342.41L394.87,270.16C398.43,263.82 407.57,263.82 411.13,270.16ZM402.89,274.66L362.39,346.9C362.34,346.98 362.4,347.09 362.5,347.09L443.5,347.09C443.6,347.09 443.66,346.98 443.61,346.9L403.12,274.66C403.06,274.57 402.94,274.57 402.89,274.66Z" />
+        </g>
+    </g>
+</svg>
